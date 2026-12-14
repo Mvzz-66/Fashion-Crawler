@@ -1,3 +1,1265 @@
 {
-	"{\"requests\":[{\"indexName\":\"Listing_production\",\"objectID\":\"114221474\"},{\"indexName\":\"Listing_production\",\"objectID\":\"114440579\"},{\"indexName\":\"Listing_production\",\"objectID\":\"111658822\"},{\"indexName\":\"Listing_production\",\"objectID\":\"102217029\"},{\"indexName\":\"Listing_production\",\"objectID\":\"112289238\"},{\"indexName\":\"Listing_production\",\"objectID\":\"110529056\"},{\"indexName\":\"Listing_production\",\"objectID\":\"109007577\"},{\"indexName\":\"Listing_production\",\"objectID\":\"100444396\"},{\"indexName\":\"Listing_production\",\"objectID\":\"108563176\"},{\"indexName\":\"Listing_production\",\"objectID\":\"110270729\"},{\"indexName\":\"Listing_production\",\"objectID\":\"95705370\"},{\"indexName\":\"Listing_production\",\"objectID\":\"103781608\"},{\"indexName\":\"Listing_production\",\"objectID\":\"108695207\"},{\"indexName\":\"Listing_production\",\"objectID\":\"112251948\"},{\"indexName\":\"Listing_production\",\"objectID\":\"105148434\"},{\"indexName\":\"Listing_production\",\"objectID\":\"104876632\"},{\"indexName\":\"Listing_production\",\"objectID\":\"107968990\"},{\"indexName\":\"Listing_production\",\"objectID\":\"102820338\"},{\"indexName\":\"Listing_production\",\"objectID\":\"104979979\"},{\"indexName\":\"Listing_production\",\"objectID\":\"93955725\"},{\"indexName\":\"Listing_production\",\"objectID\":\"102061479\"},{\"indexName\":\"Listing_production\",\"objectID\":\"109700550\"},{\"indexName\":\"Listing_production\",\"objectID\":\"113079275\"},{\"indexName\":\"Listing_production\",\"objectID\":\"109451971\"},{\"indexName\":\"Listing_production\",\"objectID\":\"93633138\"},{\"indexName\":\"Listing_production\",\"objectID\":\"111055783\"},{\"indexName\":\"Listing_production\",\"objectID\":\"110882731\"},{\"indexName\":\"Listing_production\",\"objectID\":\"108574161\"},{\"indexName\":\"Listing_production\",\"objectID\":\"97096502\"}]}": ""
+  "results": [
+    {
+      "hits": [
+        {
+          "DZ_cl_ntiles_3_A": 15,
+          "DZ_AH_enriched": true,
+          "DZ_ASE_checked_at_i": 1797231074,
+          "makeoffer": true,
+          "price_i": 180,
+          "sold": false,
+          "DZ_cl_ntiles_1_A": 3,
+          "department": "menswear",
+          "designers": [
+            {
+              "id": 799,
+              "name": "Number (N)ine"
+            }
+          ],
+          "traits": [
+            {
+              "name": "color",
+              "value": "black"
+            }
+          ],
+          "sold_price": 0,
+          "sold_at_i": 0,
+          "DZ_AH_enriched_at_i": 1797036307,
+          "DZ_score_ntiles_4_A": 31,
+          "DZ_ASE_checked": true,
+          "created_at": "2026-09-04T21:51:55.403Z",
+          "price_updated_at_i": 1797241593,
+          "dropped": true,
+          "id": 104987353,
+          "shipping": {
+            "us": {
+              "amount": 14.99,
+              "enabled": true
+            },
+            "ca": {
+              "amount": 20,
+              "enabled": true
+            },
+            "uk": {
+              "amount": 20,
+              "enabled": true
+            },
+            "eu": {
+              "amount": 20,
+              "enabled": true
+            },
+            "asia": {
+              "amount": 20,
+              "enabled": true
+            },
+            "au": {
+              "amount": 20,
+              "enabled": true
+            },
+            "other": {
+              "amount": 25,
+              "enabled": true
+            }
+          },
+          "DZ_enriched_at_i_A": 1796727106,
+          "category_size": "bottoms.30",
+          "followerno": 38,
+          "strata": "grailed",
+          "category": "bottoms",
+          "sold_at": null,
+          "category_path_size": "bottoms.denim.30",
+          "condition": "is_gently_used",
+          "DZ_score_ntiles_3_A": 15,
+          "bumped_at": "2026-09-28T21:37:56.388Z",
+          "marketplace": "grailed",
+          "size": "30",
+          "sold_price_includes_shipping": null,
+          "heat_recency": 9300.13895277922,
+          "DZ_cl_ntiles_0_A": 1,
+          "DZ_cl_ntiles_4_A": 31,
+          "DZ_enriched_A": true,
+          "price_updated_at": "2026-12-14T09:46:33.090Z",
+          "cover_photo": {
+            "id": 780566061,
+            "listing_id": 104987353,
+            "created_at": "2026-09-04T21:51:47.958Z",
+            "updated_at": "2026-09-04T21:51:48.093Z",
+            "width": 0,
+            "height": 0,
+            "url": "https://media-assets.grailed.com/prd/listing/temp/566b47a372fc49b8a1067f29442479eb",
+            "position": 0,
+            "rotate": 0,
+            "image_url": "https://media-assets.grailed.com/prd/listing/temp/566b47a372fc49b8a1067f29442479eb"
+          },
+          "repost_id": null,
+          "buynow": true,
+          "color": "black",
+          "title": "SS04 “Dream baby dream” Double Pocket Pain Denim Shorts",
+          "measurement_count": 2,
+          "DZ_cl_ntiles_2_A": 7,
+          "DZ_score_ntiles_0_A": 1,
+          "DZ_score_ntiles_2_A": 7,
+          "objectID": "104987353",
+          "badges": [],
+          "deleted": false,
+          "location": "United States",
+          "user": {
+            "id": 15380908,
+            "username": "Donov9n15",
+            "total_bought_and_sold": 3,
+            "avatar_url": "https://media-assets.grailed.com/prd/avatar/15380908/6c80c80ab6d548539c84ecb18e9534b6",
+            "seller_score": {
+              "rating_average": null,
+              "rating_count": 0
+            },
+            "trusted_seller": false
+          },
+          "DZ_score_ntiles_1_A": 3,
+          "_highlightResult": {
+            "category_path": {
+              "value": "bottoms.denim",
+              "matchLevel": "none",
+              "matchedWords": []
+            },
+            "color": {
+              "value": "black",
+              "matchLevel": "none",
+              "matchedWords": []
+            },
+            "department": {
+              "value": "menswear",
+              "matchLevel": "none",
+              "matchedWords": []
+            },
+            "designers": [
+              {
+                "name": {
+                  "value": "<em>Number (N)ine</em>",
+                  "matchLevel": "full",
+                  "fullyHighlighted": true,
+                  "matchedWords": [
+                    "number",
+                    "nine"
+                  ]
+                }
+              }
+            ],
+            "size": {
+              "value": "30",
+              "matchLevel": "none",
+              "matchedWords": []
+            },
+            "styles": [
+              {
+                "value": "vintage",
+                "matchLevel": "none",
+                "matchedWords": []
+              }
+            ],
+            "title": {
+              "value": "SS04 “Dream baby dream” Double Pocket Pain Denim Shorts",
+              "matchLevel": "none",
+              "matchedWords": []
+            },
+            "user": {
+              "username": {
+                "value": "Donov9n15",
+                "matchLevel": "none",
+                "matchedWords": []
+              }
+            }
+          },
+          "category_path": "bottoms.denim",
+          "created_at_i": 1788558715,
+          "designer_names": "Number (N)ine",
+          "price_drops": [
+            275,
+            250,
+            225,
+            200,
+            180
+          ],
+          "price": 180,
+          "sold_shipping_price": null,
+          "photo_count": 6,
+          "DZ_AH_tier": 200,
+          "heat_f": 4651.154438890331,
+          "styles": [
+            "vintage"
+          ]
+        },
+        {
+          "price_drops": [
+            300,
+            270,
+            270,
+            243
+          ],
+          "DZ_score_ntiles_0_A": 1,
+          "bumped_at": "2026-10-16T00:34:01.218Z",
+          "heat_f": 4667.878246287599,
+          "price": 243,
+          "sold": false,
+          "heat_recency": 9329.975132861673,
+          "DZ_AH_enriched": true,
+          "DZ_AH_tier": 200,
+          "badges": [],
+          "size": "m",
+          "styles": [
+            "streetwear"
+          ],
+          "sold_at_i": 0,
+          "created_at": "2026-09-18T00:33:44.327Z",
+          "deleted": false,
+          "department": "menswear",
+          "id": 106248598,
+          "repost_id": null,
+          "strata": "grailed",
+          "dropped": true,
+          "location": "United States",
+          "price_i": 243,
+          "photo_count": 5,
+          "DZ_ASE_enriched": true,
+          "price_updated_at_i": 1797218348,
+          "traits": [
+            {
+              "name": "color",
+              "value": "brown"
+            },
+            {
+              "name": "country_of_origin",
+              "value": "JP"
+            }
+          ],
+          "category_path_size": "tops.sweaters_knitwear.m",
+          "sold_price": 0,
+          "DZ_AH_enriched_at_i": 1796960078,
+          "DZ_cl_ntiles_1_A": 3,
+          "DZ_cl_ntiles_2_A": 7,
+          "DZ_cl_ntiles_4_A": 31,
+          "DZ_enriched_A": true,
+          "DZ_score_ntiles_3_A": 15,
+          "designers": [
+            {
+              "id": 799,
+              "name": "Number (N)ine"
+            }
+          ],
+          "DZ_ASE_materials": [
+            "mohair",
+            "acrylic"
+          ],
+          "DZ_cl_ntiles_3_A": 15,
+          "DZ_enriched_at_i_A": 1797219941,
+          "shipping": {
+            "us": {
+              "amount": 14.99,
+              "enabled": true
+            },
+            "ca": {
+              "amount": 20,
+              "enabled": true
+            },
+            "uk": {
+              "amount": 20,
+              "enabled": true
+            },
+            "eu": {
+              "amount": 20,
+              "enabled": true
+            },
+            "asia": {
+              "amount": 20,
+              "enabled": true
+            },
+            "au": {
+              "amount": 20,
+              "enabled": true
+            },
+            "other": {
+              "amount": 20,
+              "enabled": true
+            }
+          },
+          "DZ_ASE_search_synonyms": [
+            "striped sweater",
+            "oversized fit",
+            "fuzzy knit",
+            "crewneck",
+            "Number Nine",
+            "furry sweater",
+            "horizontal stripe"
+          ],
+          "DZ_ASE_version": 1,
+          "_highlightResult": {
+            "category_path": {
+              "value": "tops.sweaters_knitwear",
+              "matchLevel": "none",
+              "matchedWords": []
+            },
+            "color": {
+              "value": "brown",
+              "matchLevel": "none",
+              "matchedWords": []
+            },
+            "department": {
+              "value": "menswear",
+              "matchLevel": "none",
+              "matchedWords": []
+            },
+            "designers": [
+              {
+                "name": {
+                  "value": "<em>Number (N)ine</em>",
+                  "matchLevel": "full",
+                  "fullyHighlighted": true,
+                  "matchedWords": [
+                    "number",
+                    "nine"
+                  ]
+                }
+              }
+            ],
+            "size": {
+              "value": "m",
+              "matchLevel": "none",
+              "matchedWords": []
+            },
+            "styles": [
+              {
+                "value": "streetwear",
+                "matchLevel": "none",
+                "matchedWords": []
+              }
+            ],
+            "title": {
+              "value": "<em>Number (N)ine</em> Furry Feather Knit Striped Sweater Brown",
+              "matchLevel": "full",
+              "fullyHighlighted": false,
+              "matchedWords": [
+                "number",
+                "nine"
+              ]
+            },
+            "user": {
+              "username": {
+                "value": "Sneer",
+                "matchLevel": "none",
+                "matchedWords": []
+              }
+            },
+            "DZ_ASE_materials": [
+              {
+                "value": "mohair",
+                "matchLevel": "none",
+                "matchedWords": []
+              },
+              {
+                "value": "acrylic",
+                "matchLevel": "none",
+                "matchedWords": []
+              }
+            ],
+            "DZ_ASE_search_synonyms": [
+              {
+                "value": "striped sweater",
+                "matchLevel": "none",
+                "matchedWords": []
+              },
+              {
+                "value": "oversized fit",
+                "matchLevel": "none",
+                "matchedWords": []
+              },
+              {
+                "value": "fuzzy knit",
+                "matchLevel": "none",
+                "matchedWords": []
+              },
+              {
+                "value": "crewneck",
+                "matchLevel": "none",
+                "matchedWords": []
+              },
+              {
+                "value": "<em>Number</em> <em>Nine</em>",
+                "matchLevel": "full",
+                "fullyHighlighted": true,
+                "matchedWords": [
+                  "number",
+                  "nine"
+                ]
+              },
+              {
+                "value": "furry sweater",
+                "matchLevel": "none",
+                "matchedWords": []
+              },
+              {
+                "value": "horizontal stripe",
+                "matchLevel": "none",
+                "matchedWords": []
+              }
+            ]
+          },
+          "buynow": true,
+          "category_path": "tops.sweaters_knitwear",
+          "category_size": "tops.m",
+          "category": "tops",
+          "created_at_i": 1789691624,
+          "sold_at": null,
+          "DZ_cl_ntiles_0_A": 1,
+          "DZ_score_ntiles_1_A": 3,
+          "color": "brown",
+          "condition": "is_gently_used",
+          "cover_photo": {
+            "id": 790448588,
+            "listing_id": 106248598,
+            "created_at": "2025-12-21T21:17:09.089Z",
+            "updated_at": "2026-09-18T00:33:43.163Z",
+            "width": 0,
+            "height": 0,
+            "url": "https://media-assets.grailed.com/prd/listing/temp/880b39116ba94d2db48530720fdacddd",
+            "position": 0,
+            "rotate": 0,
+            "image_url": "https://media-assets.grailed.com/prd/listing/temp/880b39116ba94d2db48530720fdacddd"
+          },
+          "marketplace": "grailed",
+          "measurement_count": 4,
+          "DZ_ASE_checked": true,
+          "DZ_ASE_checked_at_i": 1797187474,
+          "DZ_ASE_hash": "fac9dd2ddae9517dd6d21d7c83ef2a38",
+          "designer_names": "Number (N)ine",
+          "makeoffer": true,
+          "user": {
+            "id": 102328,
+            "username": "Sneer",
+            "total_bought_and_sold": 6317,
+            "avatar_url": "https://media-assets.grailed.com/prd/avatar/102328/64de5f72e1f9490698cd12eaaa6cb22e",
+            "seller_score": {
+              "rating_average": 4.943276477588259,
+              "rating_count": 2521
+            },
+            "trusted_seller": true
+          },
+          "DZ_score_ntiles_2_A": 7,
+          "price_updated_at": "2026-12-14T03:19:08.391Z",
+          "sold_price_includes_shipping": null,
+          "sold_shipping_price": null,
+          "DZ_ASE_style_context": "Number (N)ine striped crewneck sweater in brown and tan with a fuzzy, textured knit construction. The horizontal stripe pattern and oversized fit make this a distinctive piece from the Japanese designer's archive.",
+          "followerno": 232,
+          "title": "Number (N)ine Furry Feather Knit Striped Sweater Brown",
+          "DZ_score_ntiles_4_A": 31,
+          "objectID": "106248598"
+        },
+        {
+          "makeoffer": true,
+          "sold_shipping_price": null,
+          "measurement_count": 5,
+          "DZ_score_ntiles_2_A": 7,
+          "heat_f": 4739.024392594035,
+          "DZ_AH_enriched_at_i": 1796928669,
+          "category": "tops",
+          "created_at_i": 1796323479,
+          "sold_price": 0,
+          "DZ_ASE_checked": true,
+          "DZ_ASE_checked_at_i": 1796411062,
+          "DZ_AH_enriched": true,
+          "DZ_cl_ntiles_4_A": 31,
+          "DZ_score_ntiles_0_A": 1,
+          "bumped_at": "2026-12-13T23:07:25.771Z",
+          "condition": "is_new",
+          "DZ_cl_ntiles_2_A": 7,
+          "_highlightResult": {
+            "category_path": {
+              "value": "tops.short_sleeve_shirts",
+              "matchLevel": "none",
+              "matchedWords": []
+            },
+            "color": {
+              "value": "black",
+              "matchLevel": "none",
+              "matchedWords": []
+            },
+            "department": {
+              "value": "menswear",
+              "matchLevel": "none",
+              "matchedWords": []
+            },
+            "designers": [
+              {
+                "name": {
+                  "value": "<em>Number (N)ine</em>",
+                  "matchLevel": "full",
+                  "fullyHighlighted": true,
+                  "matchedWords": [
+                    "number",
+                    "nine"
+                  ]
+                }
+              }
+            ],
+            "size": {
+              "value": "l",
+              "matchLevel": "none",
+              "matchedWords": []
+            },
+            "styles": [
+              {
+                "value": "avant-garde",
+                "matchLevel": "none",
+                "matchedWords": []
+              }
+            ],
+            "title": {
+              "value": "Ganesh Tee Winny",
+              "matchLevel": "none",
+              "matchedWords": []
+            },
+            "user": {
+              "username": {
+                "value": "Arwy",
+                "matchLevel": "none",
+                "matchedWords": []
+              }
+            },
+            "DZ_ASE_materials": [
+              {
+                "value": "cotton",
+                "matchLevel": "none",
+                "matchedWords": []
+              }
+            ],
+            "DZ_ASE_search_synonyms": [
+              {
+                "value": "Ganesh tee",
+                "matchLevel": "none",
+                "matchedWords": []
+              },
+              {
+                "value": "Winny tee",
+                "matchLevel": "none",
+                "matchedWords": []
+              },
+              {
+                "value": "necklace print tee",
+                "matchLevel": "none",
+                "matchedWords": []
+              },
+              {
+                "value": "jewelry graphic tee",
+                "matchLevel": "none",
+                "matchedWords": []
+              },
+              {
+                "value": "Hindu necklace tee",
+                "matchLevel": "none",
+                "matchedWords": []
+              },
+              {
+                "value": "screenprint tee",
+                "matchLevel": "none",
+                "matchedWords": []
+              }
+            ]
+          },
+          "category_size": "tops.l",
+          "color": "black",
+          "sold_at_i": 0,
+          "DZ_cl_ntiles_3_A": 15,
+          "DZ_score_ntiles_3_A": 15,
+          "DZ_ASE_style_context": "Black short-sleeve cotton tee with a large hand-screenprinted white graphic of three stacked ornate necklaces, referencing necklaces worn by Hindu gods. The graphic is the defining feature of the piece.",
+          "location": "Europe",
+          "shipping": {
+            "us": {
+              "amount": 15,
+              "enabled": true
+            },
+            "ca": {
+              "amount": 15,
+              "enabled": true
+            },
+            "uk": {
+              "amount": 7,
+              "enabled": true
+            },
+            "eu": {
+              "amount": 7,
+              "enabled": true
+            },
+            "asia": {
+              "amount": 25,
+              "enabled": true
+            },
+            "au": {
+              "amount": 25,
+              "enabled": true
+            },
+            "other": {
+              "amount": 25,
+              "enabled": true
+            }
+          },
+          "badges": [],
+          "marketplace": "grailed",
+          "price": 40,
+          "sold": false,
+          "heat_recency": 9477.878860186627,
+          "photo_count": 4,
+          "designer_names": "Number (N)ine",
+          "id": 114279168,
+          "price_i": 40,
+          "size": "l",
+          "sold_at": null,
+          "sold_price_includes_shipping": null,
+          "DZ_enriched_at_i_A": 1797203493,
+          "price_updated_at_i": 1797203206,
+          "title": "Ganesh Tee Winny",
+          "user": {
+            "id": 7615832,
+            "username": "Arwy",
+            "total_bought_and_sold": 4,
+            "avatar_url": "https://media-assets.grailed.com/prd/avatar/7615832/8959a0fd8f8347c2aa52e4993caf7b32",
+            "seller_score": {
+              "rating_average": 5.0,
+              "rating_count": 1
+            },
+            "trusted_seller": false
+          },
+          "styles": [
+            "avant-garde"
+          ],
+          "DZ_ASE_search_synonyms": [
+            "Ganesh tee",
+            "Winny tee",
+            "necklace print tee",
+            "jewelry graphic tee",
+            "Hindu necklace tee",
+            "screenprint tee"
+          ],
+          "category_path": "tops.short_sleeve_shirts",
+          "followerno": 9,
+          "DZ_AH_tier": 200,
+          "DZ_ASE_version": 1,
+          "created_at": "2026-12-03T18:44:39.631Z",
+          "dropped": false,
+          "traits": [
+            {
+              "name": "color",
+              "value": "black"
+            },
+            {
+              "name": "country_of_origin",
+              "value": "NL"
+            }
+          ],
+          "DZ_enriched_A": true,
+          "DZ_ASE_enriched": true,
+          "repost_id": null,
+          "deleted": false,
+          "price_drops": [],
+          "objectID": "114279168",
+          "DZ_cl_ntiles_0_A": 1,
+          "DZ_score_ntiles_4_A": 31,
+          "price_updated_at": "2026-12-13T23:06:46.901Z",
+          "buynow": true,
+          "strata": "basic",
+          "DZ_cl_ntiles_1_A": 3,
+          "DZ_score_ntiles_1_A": 3,
+          "DZ_ASE_hash": "9c71810d602af650b5669596642f3db1",
+          "DZ_ASE_materials": [
+            "cotton"
+          ],
+          "category_path_size": "tops.short_sleeve_shirts.l",
+          "cover_photo": {
+            "id": 853488265,
+            "listing_id": 114279168,
+            "created_at": "2026-12-03T18:44:30.221Z",
+            "updated_at": "2026-12-03T18:44:30.405Z",
+            "width": 0,
+            "height": 0,
+            "url": "https://media-assets.grailed.com/prd/listing/temp/6a611ccd8c4341fda305fa8598644c6d",
+            "position": 0,
+            "rotate": 0,
+            "image_url": "https://media-assets.grailed.com/prd/listing/temp/6a611ccd8c4341fda305fa8598644c6d"
+          },
+          "department": "menswear",
+          "designers": [
+            {
+              "id": 799,
+              "name": "Number (N)ine"
+            }
+          ]
+        },
+        {
+          "DZ_AH_enriched_at_i": 1796922671,
+          "sold": false,
+          "strata": "basic",
+          "styles": [
+            "avant-garde"
+          ],
+          "DZ_ASE_version": 1,
+          "size": "m",
+          "sold_shipping_price": null,
+          "DZ_ASE_enriched": true,
+          "shipping": {
+            "us": {
+              "amount": 15,
+              "enabled": true
+            },
+            "ca": {
+              "amount": 15,
+              "enabled": true
+            },
+            "uk": {
+              "amount": 7,
+              "enabled": true
+            },
+            "eu": {
+              "amount": 7,
+              "enabled": true
+            },
+            "asia": {
+              "amount": 25,
+              "enabled": true
+            },
+            "au": {
+              "amount": 25,
+              "enabled": true
+            },
+            "other": {
+              "amount": 25,
+              "enabled": true
+            }
+          },
+          "DZ_ASE_checked_at_i": 1796404264,
+          "DZ_ASE_search_synonyms": [
+            "Ganesh tee",
+            "Winny tee",
+            "Number Nine graphic tee",
+            "Hindu necklace print tee",
+            "screenprinted necklace tee",
+            "3 necklaces tee"
+          ],
+          "designer_names": "Number (N)ine",
+          "heat_f": 4740.243667729748,
+          "DZ_cl_ntiles_2_A": 7,
+          "badges": [],
+          "color": "black",
+          "deleted": false,
+          "marketplace": "grailed",
+          "user": {
+            "id": 7615832,
+            "username": "Arwy",
+            "total_bought_and_sold": 4,
+            "avatar_url": "https://media-assets.grailed.com/prd/avatar/7615832/8959a0fd8f8347c2aa52e4993caf7b32",
+            "seller_score": {
+              "rating_average": 5.0,
+              "rating_count": 1
+            },
+            "trusted_seller": false
+          },
+          "sold_price": 0,
+          "DZ_cl_ntiles_1_A": 3,
+          "DZ_score_ntiles_1_A": 3,
+          "price_updated_at_i": 1797203187,
+          "measurement_count": 5,
+          "DZ_ASE_materials": [
+            "cotton"
+          ],
+          "objectID": "114271039",
+          "category_size": "tops.m",
+          "makeoffer": true,
+          "title": "Ganesh Tee Winny",
+          "sold_at": null,
+          "photo_count": 4,
+          "DZ_enriched_at_i_A": 1797203493,
+          "price_drops": [],
+          "dropped": false,
+          "repost_id": null,
+          "DZ_cl_ntiles_3_A": 15,
+          "DZ_score_ntiles_3_A": 15,
+          "created_at": "2026-12-03T17:03:31.394Z",
+          "sold_at_i": 0,
+          "heat_recency": 9479.027903840859,
+          "DZ_cl_ntiles_0_A": 1,
+          "DZ_ASE_style_context": "Black cotton short-sleeve tee with a large white screenprinted graphic of three layered ornamental necklaces, referencing Hindu deity jewelry. Hand screenprinted in the Netherlands.",
+          "department": "menswear",
+          "price_i": 40,
+          "DZ_AH_enriched": true,
+          "DZ_cl_ntiles_4_A": 31,
+          "_highlightResult": {
+            "category_path": {
+              "value": "tops.short_sleeve_shirts",
+              "matchLevel": "none",
+              "matchedWords": []
+            },
+            "color": {
+              "value": "black",
+              "matchLevel": "none",
+              "matchedWords": []
+            },
+            "department": {
+              "value": "menswear",
+              "matchLevel": "none",
+              "matchedWords": []
+            },
+            "designers": [
+              {
+                "name": {
+                  "value": "<em>Number (N)ine</em>",
+                  "matchLevel": "full",
+                  "fullyHighlighted": true,
+                  "matchedWords": [
+                    "number",
+                    "nine"
+                  ]
+                }
+              }
+            ],
+            "size": {
+              "value": "m",
+              "matchLevel": "none",
+              "matchedWords": []
+            },
+            "styles": [
+              {
+                "value": "avant-garde",
+                "matchLevel": "none",
+                "matchedWords": []
+              }
+            ],
+            "title": {
+              "value": "Ganesh Tee Winny",
+              "matchLevel": "none",
+              "matchedWords": []
+            },
+            "user": {
+              "username": {
+                "value": "Arwy",
+                "matchLevel": "none",
+                "matchedWords": []
+              }
+            },
+            "DZ_ASE_materials": [
+              {
+                "value": "cotton",
+                "matchLevel": "none",
+                "matchedWords": []
+              }
+            ],
+            "DZ_ASE_search_synonyms": [
+              {
+                "value": "Ganesh tee",
+                "matchLevel": "none",
+                "matchedWords": []
+              },
+              {
+                "value": "Winny tee",
+                "matchLevel": "none",
+                "matchedWords": []
+              },
+              {
+                "value": "<em>Number</em> <em>Nine</em> graphic tee",
+                "matchLevel": "full",
+                "fullyHighlighted": false,
+                "matchedWords": [
+                  "number",
+                  "nine"
+                ]
+              },
+              {
+                "value": "Hindu necklace print tee",
+                "matchLevel": "none",
+                "matchedWords": []
+              },
+              {
+                "value": "screenprinted necklace tee",
+                "matchLevel": "none",
+                "matchedWords": []
+              },
+              {
+                "value": "3 necklaces tee",
+                "matchLevel": "none",
+                "matchedWords": []
+              }
+            ]
+          },
+          "price": 40,
+          "category_path_size": "tops.short_sleeve_shirts.m",
+          "category_path": "tops.short_sleeve_shirts",
+          "DZ_enriched_A": true,
+          "category": "tops",
+          "designers": [
+            {
+              "id": 799,
+              "name": "Number (N)ine"
+            }
+          ],
+          "followerno": 22,
+          "traits": [
+            {
+              "name": "color",
+              "value": "black"
+            },
+            {
+              "name": "country_of_origin",
+              "value": "NL"
+            }
+          ],
+          "sold_price_includes_shipping": null,
+          "DZ_score_ntiles_0_A": 1,
+          "DZ_score_ntiles_2_A": 7,
+          "DZ_score_ntiles_4_A": 31,
+          "condition": "is_new",
+          "DZ_ASE_hash": "0e75cafffd1ffbb8469431a5d44dcb16",
+          "bumped_at": "2026-12-13T23:07:21.671Z",
+          "buynow": true,
+          "id": 114271039,
+          "DZ_AH_tier": 200,
+          "DZ_ASE_checked": true,
+          "cover_photo": {
+            "id": 853421172,
+            "listing_id": 114271039,
+            "created_at": "2026-12-03T17:03:21.212Z",
+            "updated_at": "2026-12-03T17:03:21.366Z",
+            "width": null,
+            "height": null,
+            "url": "https://media-assets.grailed.com/prd/listing/temp/6a611ccd8c4341fda305fa8598644c6d",
+            "position": 0,
+            "rotate": 0,
+            "image_url": "https://media-assets.grailed.com/prd/listing/temp/6a611ccd8c4341fda305fa8598644c6d"
+          },
+          "created_at_i": 1796317411,
+          "location": "Europe",
+          "price_updated_at": "2026-12-13T23:06:27.709Z"
+        },
+        {
+          "category": "tops",
+          "marketplace": "grailed",
+          "heat_recency": 9470.242476755178,
+          "DZ_cl_ntiles_0_A": 1,
+          "DZ_score_ntiles_1_A": 3,
+          "DZ_ASE_style_context": "A tan Number (N)ine hoodie with cream side panels, a kangaroo pocket and a small chest logo. Worn seldom and in great condition, cut true to size.",
+          "condition": "is_gently_used",
+          "created_at_i": 1795970669,
+          "price_updated_at": "2026-12-13T22:20:49.984Z",
+          "sold_at": null,
+          "strata": "grailed",
+          "sold_shipping_price": null,
+          "shipping": {
+            "us": {
+              "amount": 10.99,
+              "enabled": true
+            },
+            "ca": {
+              "amount": 25,
+              "enabled": true
+            },
+            "uk": {
+              "amount": 25,
+              "enabled": true
+            },
+            "eu": {
+              "amount": 25,
+              "enabled": false
+            },
+            "asia": {
+              "amount": 25,
+              "enabled": true
+            },
+            "au": {
+              "amount": 25,
+              "enabled": true
+            },
+            "other": {
+              "amount": 25,
+              "enabled": true
+            }
+          },
+          "DZ_score_ntiles_2_A": 7,
+          "sold_price": 0,
+          "DZ_cl_ntiles_4_A": 31,
+          "dropped": true,
+          "price_drops": [
+            90,
+            81,
+            72
+          ],
+          "price": 72,
+          "size": "s",
+          "traits": [
+            {
+              "name": "color",
+              "value": "brown"
+            }
+          ],
+          "DZ_cl_ntiles_1_A": 3,
+          "DZ_ASE_materials": [
+            "cotton",
+            "polyester"
+          ],
+          "bumped_at": "2026-11-28T16:44:17.693Z",
+          "buynow": true,
+          "sold": false,
+          "user": {
+            "id": 12621279,
+            "username": "alexgetsfly",
+            "total_bought_and_sold": 8,
+            "avatar_url": "https://media-assets.grailed.com/prd/avatar/12621279/07c3d83360ee4c5b8b1cf564ac7777c9",
+            "seller_score": {
+              "rating_average": null,
+              "rating_count": 0
+            },
+            "trusted_seller": false
+          },
+          "color": "brown",
+          "DZ_enriched_A": true,
+          "category_size": "tops.s",
+          "deleted": false,
+          "designer_names": "Number (N)ine",
+          "heat_f": 4735.47145823666,
+          "repost_id": null,
+          "DZ_score_ntiles_0_A": 1,
+          "badges": [],
+          "sold_at_i": 0,
+          "DZ_score_ntiles_3_A": 15,
+          "cover_photo": {
+            "id": 849627755,
+            "listing_id": 113783587,
+            "created_at": "2026-11-28T16:44:17.553Z",
+            "updated_at": "2026-11-28T16:44:17.709Z",
+            "width": null,
+            "height": null,
+            "url": "https://media-assets.grailed.com/prd/listing/temp/436f4de03aea4f01b12d3b23ea9536a3",
+            "position": 0,
+            "rotate": 0,
+            "image_url": "https://media-assets.grailed.com/prd/listing/temp/436f4de03aea4f01b12d3b23ea9536a3"
+          },
+          "department": "menswear",
+          "location": "United States",
+          "DZ_AH_enriched_at_i": 1797181873,
+          "category_path": "tops.sweatshirts_hoodies",
+          "title": "Number (N)ine Logo Hoodie",
+          "DZ_ASE_enriched": true,
+          "makeoffer": true,
+          "sold_price_includes_shipping": null,
+          "DZ_AH_tier": 200,
+          "DZ_cl_ntiles_2_A": 7,
+          "DZ_enriched_at_i_A": 1797200767,
+          "category_path_size": "tops.sweatshirts_hoodies.s",
+          "DZ_AH_enriched": true,
+          "DZ_ASE_hash": "038046aab790de8f5217dbc9afc130a2",
+          "DZ_ASE_search_synonyms": [
+            "Number Nine hoodie",
+            "Number Nine logo hoodie",
+            "Nine hoodie",
+            "tan hoodie",
+            "cream panel hoodie",
+            "kangaroo pocket hoodie",
+            "Japanese streetwear hoodie",
+            "Number (N)ine sweatshirt",
+            "size 1 hoodie"
+          ],
+          "_highlightResult": {
+            "category_path": {
+              "value": "tops.sweatshirts_hoodies",
+              "matchLevel": "none",
+              "matchedWords": []
+            },
+            "color": {
+              "value": "brown",
+              "matchLevel": "none",
+              "matchedWords": []
+            },
+            "department": {
+              "value": "menswear",
+              "matchLevel": "none",
+              "matchedWords": []
+            },
+            "designers": [
+              {
+                "name": {
+                  "value": "<em>Number (N)ine</em>",
+                  "matchLevel": "full",
+                  "fullyHighlighted": true,
+                  "matchedWords": [
+                    "number",
+                    "nine"
+                  ]
+                }
+              }
+            ],
+            "size": {
+              "value": "s",
+              "matchLevel": "none",
+              "matchedWords": []
+            },
+            "title": {
+              "value": "<em>Number (N)ine</em> Logo Hoodie",
+              "matchLevel": "full",
+              "fullyHighlighted": false,
+              "matchedWords": [
+                "number",
+                "nine"
+              ]
+            },
+            "user": {
+              "username": {
+                "value": "alexgetsfly",
+                "matchLevel": "none",
+                "matchedWords": []
+              }
+            },
+            "DZ_ASE_materials": [
+              {
+                "value": "cotton",
+                "matchLevel": "none",
+                "matchedWords": []
+              },
+              {
+                "value": "polyester",
+                "matchLevel": "none",
+                "matchedWords": []
+              }
+            ],
+            "DZ_ASE_search_synonyms": [
+              {
+                "value": "<em>Number</em> <em>Nine</em> hoodie",
+                "matchLevel": "full",
+                "fullyHighlighted": false,
+                "matchedWords": [
+                  "number",
+                  "nine"
+                ]
+              },
+              {
+                "value": "<em>Number</em> <em>Nine</em> logo hoodie",
+                "matchLevel": "full",
+                "fullyHighlighted": false,
+                "matchedWords": [
+                  "number",
+                  "nine"
+                ]
+              },
+              {
+                "value": "<em>Nine</em> hoodie",
+                "matchLevel": "partial",
+                "fullyHighlighted": false,
+                "matchedWords": [
+                  "nine"
+                ]
+              },
+              {
+                "value": "tan hoodie",
+                "matchLevel": "none",
+                "matchedWords": []
+              },
+              {
+                "value": "cream panel hoodie",
+                "matchLevel": "none",
+                "matchedWords": []
+              },
+              {
+                "value": "kangaroo pocket hoodie",
+                "matchLevel": "none",
+                "matchedWords": []
+              },
+              {
+                "value": "Japanese streetwear hoodie",
+                "matchLevel": "none",
+                "matchedWords": []
+              },
+              {
+                "value": "<em>Number (N)ine</em> sweatshirt",
+                "matchLevel": "full",
+                "fullyHighlighted": false,
+                "matchedWords": [
+                  "number",
+                  "nine"
+                ]
+              },
+              {
+                "value": "size 1 hoodie",
+                "matchLevel": "none",
+                "matchedWords": []
+              }
+            ]
+          },
+          "DZ_ASE_checked": true,
+          "DZ_ASE_checked_at_i": 1796057229,
+          "DZ_cl_ntiles_3_A": 15,
+          "price_updated_at_i": 1797200449,
+          "created_at": "2026-11-29T16:44:29.142Z",
+          "photo_count": 5,
+          "measurement_count": 4,
+          "designers": [
+            {
+              "id": 799,
+              "name": "Number (N)ine"
+            }
+          ],
+          "id": 113783587,
+          "price_i": 72,
+          "styles": [],
+          "objectID": "113783587",
+          "followerno": 23,
+          "DZ_ASE_version": 1,
+          "DZ_score_ntiles_4_A": 31
+        }
+      ],
+      "nbHits": 16122,
+      "hitsPerPage": 5,
+      "index": "Listing_by_listing_quality_production",
+      "page": 0,
+      "nbPages": 200,
+      "processingTimeMS": 37,
+      "processingTimingsMS": {
+        "drrPromotedObjectIDs": {
+          "total": 0
+        },
+        "makeLegacyExtensionAggregateResponse": {
+          "total": 0
+        },
+        "engineSearch": {
+          "_request": {
+            "roundTrip": 14
+          },
+          "total": 35,
+          "fetch": {
+            "scanning": 30,
+            "total": 31
+          }
+        },
+        "total": 37,
+        "normalizeText": {
+          "total": 0
+        },
+        "makeLegacyExtensionRequest": {
+          "total": 0
+        },
+        "isLegacyExtensionEnabled": {
+          "total": 0
+        },
+        "getAIConfig": {
+          "total": 0
+        },
+        "runLegacyExtension": {
+          "total": 1
+        }
+      },
+      "exhaustiveNbHits": false,
+      "exhaustiveTypo": false,
+      "query": "number nine",
+      "params": "query=number+nine&hitsPerPage=5&page=0&numericFilters=%5B%22price_i%3E%3D0%22%2C%22price_i%3C%3D1000000%22%5D&optionalFacetFilters=%5B%22designers.name%3Anumbers%22%2C%22designers.name%3Anike%22%5D&userToken=16619529",
+      "renderingContent": {},
+      "exhaustive": {
+        "nbHits": false,
+        "typo": false
+      },
+      "appliedRelevancyStrictness": 0,
+      "nbSortedHits": 1327
+    }
+  ]
 }
