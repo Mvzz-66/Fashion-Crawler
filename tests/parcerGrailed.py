@@ -4,7 +4,7 @@ import json
     Prints out the keys of the first hit in the search results from the Algolia search endpoint.
 """
 
-with open("samples/grailed_search.json", encoding="utf-8") as f:
+with open("samples/grailed_hit.json", encoding="utf-8") as f:
     data = json.load(f)
 
 hit = data["results"][0]["hits"][0]

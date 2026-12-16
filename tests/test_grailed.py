@@ -1,12 +1,19 @@
 import json
+from decimal import Decimal
+from src.adapters.grailed import parse
 
-from src.adapters import grailed
-from src import models
+def test_parse():
+    with open("samples/grailed_hit.json", encoding="utf-8") as f:
+        data = json.load(f)
 
-with open("samples/grailed_hit.json") as hit:
-    hit_attr = json.load(hit)
+    listings = parse(data)
 
-listings = grailed.parse(hit_attr)
-
-for listing in listings:
-    print(listing)
+    assert len(listings) == 5
+    first = listings[0]
+    assert first.external_id == "104987353"
+    assert first.price == Decimal("180")
+    assert first.size_raw == "30"
+    assert first.brand_raw == "Number (N)ine"
+    assert first.url == "https://www.grailed.com/listings/104987353"
+    assert first.image_url is not None
+    assert first.status == "active"
