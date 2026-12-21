@@ -4,6 +4,8 @@ A personal tool for searching second-hand fashion listings across multiple marke
 
 > Personal, non-commercial project designed for individual use and local execution.
 
+The full plan (architecture, database schema, algorithms, roadmap and risks) is in [docs/PLAN.md](docs/PLAN.md) (in Italian).
+
 ## Objectives
 
 - Search for items by brand, size, and price range across multiple platforms.
@@ -19,7 +21,9 @@ A personal tool for searching second-hand fashion listings across multiple marke
 | Grailed | Search and `parse()` working, tested on active listings |
 | Vinted | Not implemented |
 | Mercari JP | Not implemented |
-| The RealReal, Vestiaire Collective | Postponed |
+| The RealReal, Vestiaire Collective | Out of scope (no public API, strong anti-bot protections) |
+
+Margins are calculated in EUR for resale on **Vinted Italy**.
 
 Grailed still needs to be tested against **sold listings** (fields such as `sold`, `sold_at`, and `sold_price`), which will be necessary for accurate market price comparisons.
 
@@ -53,9 +57,10 @@ Raw platform response → parse() → Listing
 ```text
 Fashion-Crawler/
 ├── pytest.ini
+├── docs/
+│   └── PLAN.md               # Project plan
 ├── samples/                  # Saved real responses used for testing
 │   └── grailed_hit.json
-├── scripts/                  # Payload exploration scripts
 ├── src/
 │   ├── __init__.py
 │   ├── models.py             # Listing dataclass
@@ -63,16 +68,17 @@ Fashion-Crawler/
 │       ├── __init__.py
 │       └── grailed.py        # parse_hit() and parse() for Grailed
 └── tests/
-    └── test_grailed.py
+    ├── test_grailed.py
+    └── *.py                  # Manual scripts (Algolia), not collected by pytest
 ```
 
 ## Requirements
 
 - Python 3.10 or higher
-- `pytest` for testing
+- `pytest` for testing; `httpx` and `python-dotenv` for the scripts that make live requests
 
 ```bash
-pip install pytest
+pip install pytest httpx python-dotenv
 ```
 
 ## Usage
@@ -97,6 +103,12 @@ Run a project module (use dots instead of slashes, without the `.py` extension):
 python -m src.adapters.grailed
 ```
 
+Run a live Grailed search (requires a valid key in `.env`; overwrites `samples/grailed_search.json`):
+
+```bash
+python tests/statusAlgoliaCheck.py "rick owens"
+```
+
 ## Grailed Notes
 
 - Search requests are sent through the Algolia endpoint used by the website.
@@ -106,13 +118,13 @@ python -m src.adapters.grailed
 
 ## Roadmap
 
-1. Verify the fields available on sold Grailed listings and add the corresponding tests.
-2. Implement automatic Algolia API key regeneration.
-3. Store listings locally using SQLite.
-4. Implement adapters for Vinted and Mercari JP.
-5. Develop market price evaluation and resale margin calculations.
-6. Implement filters for brand, size, and price.
-7. Build a web application, with potential mobile access in the future.
+Details and completion criteria are in [docs/PLAN.md](docs/PLAN.md#7-development-roadmap).
+
+- **P0** Cleanup: `.gitignore`, `.env` out of git, `base.py` imports, `requirements.txt`
+- **P1** Grailed MVP: fetching in `src/`, automatic key renewal, sold listings, SQLite, CLI
+- **P2** Market price and margin (resale on Vinted)
+- **P3** Streamlit interface with filters and sorting
+- **P4–P6** Vinted, Mercari JP, watchlist and price history
 
 ## Important Notes
 

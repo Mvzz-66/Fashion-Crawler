@@ -1,5 +1,5 @@
 from abc import ABC, abstractmethod
-from models import Listing
+from src.models import Listing
 
 class BaseAdapter(ABC):
     """
