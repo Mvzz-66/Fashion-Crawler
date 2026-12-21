@@ -13,7 +13,7 @@ Personal, local-only tool that searches second-hand fashion marketplaces to judg
 Run everything from the repository root: sample paths are relative and imports use the `src.` package prefix.
 
 ```bash
-pip install pytest httpx python-dotenv     # no requirements file; httpx/dotenv are only used by the live scripts
+pip install -r requirements.txt           # httpx/dotenv are only used by the live scripts
 
 python -m pytest                                     # all tests
 python -m pytest tests/test_grailed.py::test_parse   # single test

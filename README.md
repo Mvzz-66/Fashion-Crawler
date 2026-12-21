@@ -78,7 +78,7 @@ Fashion-Crawler/
 - `pytest` for testing; `httpx` and `python-dotenv` for the scripts that make live requests
 
 ```bash
-pip install pytest httpx python-dotenv
+pip install -r requirements.txt
 ```
 
 ## Usage
