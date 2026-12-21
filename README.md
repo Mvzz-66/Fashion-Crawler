@@ -1,119 +1,119 @@
 # Fashion-Crawler
 
-Strumento personale per cercare annunci di moda di seconda mano su più marketplace, con l'obiettivo di capire a colpo d'occhio se un prezzo è conveniente e quanto si può guadagnare rivendendo il capo.
+A personal tool for searching second-hand fashion listings across multiple marketplaces, with the goal of quickly identifying good deals and estimating potential resale profits.
 
-> Progetto personale, non commerciale, pensato per uso proprio e per essere eseguito in locale.
+> Personal, non-commercial project designed for individual use and local execution.
 
-## Obiettivi
+## Objectives
 
-- Cercare capi per brand, taglia e fascia di prezzo su più piattaforme
-- Aprire direttamente il link dell'annuncio originale
-- Confrontare il prezzo con il mercato (annunci attivi e venduti)
-- Stimare i margini di guadagno per la rivendita
-- Monitorare nel tempo i capi di maggiore interesse
+- Search for items by brand, size, and price range across multiple platforms.
+- Open the original listing directly through its URL.
+- Compare listing prices against market prices (active and sold listings).
+- Estimate potential resale profit margins.
+- Track items of interest over time.
 
-## Stato del progetto
+## Project Status
 
-| Piattaforma | Stato |
+| Platform | Status |
 |---|---|
-| Grailed | Ricerca e `parse()` funzionanti, testati su annunci attivi |
-| Vinted | Da fare |
-| Mercari JP | Da fare |
-| The RealReal, Vestiaire Collective | Rimandati |
+| Grailed | Search and `parse()` working, tested on active listings |
+| Vinted | Not implemented |
+| Mercari JP | Not implemented |
+| The RealReal, Vestiaire Collective | Postponed |
 
-Per Grailed manca ancora la verifica sugli annunci **venduti** (campi `sold`, `sold_at`, `sold_price`), che servirà per il confronto con il prezzo di mercato.
+Grailed still needs to be tested against **sold listings** (fields such as `sold`, `sold_at`, and `sold_price`), which will be necessary for accurate market price comparisons.
 
-## Come funziona
+## How It Works
 
-Ogni piattaforma ha un *adapter* che scarica i dati grezzi e li trasforma in un oggetto `Listing` comune. Il resto dell'app lavora solo su `Listing`, quindi aggiungere una nuova piattaforma significa scrivere un nuovo adapter.
+Each platform has its own *adapter*, which retrieves raw data and transforms it into a common `Listing` object. The rest of the application works exclusively with `Listing`, meaning that adding a new platform only requires implementing a new adapter.
 
+```text
+Raw platform response → parse() → Listing
 ```
-risposta grezza della piattaforma  →  parse()  →  Listing
-```
 
-Campi di `Listing`:
+### `Listing` Fields
 
-| Campo | Descrizione |
+| Field | Description |
 |---|---|
-| `platform` | Piattaforma di origine (es. `grailed`) |
-| `external_id` | ID dell'annuncio sulla piattaforma |
-| `url` | Link diretto all'annuncio |
-| `title` | Titolo dell'annuncio |
-| `brand_raw` | Brand così come scritto nell'annuncio |
-| `price` | Prezzo (`Decimal`), spedizione esclusa |
-| `currency` | Valuta (Grailed: USD) |
-| `size_raw` | Taglia grezza |
-| `condition_raw` | Condizione grezza (es. `is_new`, `is_gently_used`) |
-| `image_url` | Immagine di copertina |
-| `status` | `active` oppure `sold` |
-| `fetched_at` | Data e ora (UTC) in cui il dato è stato scaricato |
+| `platform` | Source platform (e.g. `grailed`) |
+| `external_id` | Listing ID on the platform |
+| `url` | Direct link to the original listing |
+| `title` | Listing title |
+| `brand_raw` | Brand name as provided in the listing |
+| `price` | Price (`Decimal`), excluding shipping |
+| `currency` | Currency (Grailed: USD) |
+| `size_raw` | Original size value |
+| `condition_raw` | Original condition (e.g. `is_new`, `is_gently_used`) |
+| `image_url` | Cover image URL |
+| `status` | `active` or `sold` |
+| `fetched_at` | Date and time (UTC) when the data was retrieved |
 
-## Struttura della repository
+## Repository Structure
 
-```
+```text
 Fashion-Crawler/
 ├── pytest.ini
-├── samples/                  # risposte reali salvate, usate nei test
+├── samples/                  # Saved real responses used for testing
 │   └── grailed_hit.json
-├── scripts/                  # script di esplorazione dei payload
+├── scripts/                  # Payload exploration scripts
 ├── src/
 │   ├── __init__.py
-│   ├── models.py             # dataclass Listing
+│   ├── models.py             # Listing dataclass
 │   └── adapters/
 │       ├── __init__.py
-│       └── grailed.py        # parse_hit() e parse() per Grailed
+│       └── grailed.py        # parse_hit() and parse() for Grailed
 └── tests/
     └── test_grailed.py
 ```
 
-## Requisiti
+## Requirements
 
-- Python 3.10 o superiore
-- `pytest` per i test
+- Python 3.10 or higher
+- `pytest` for testing
 
 ```bash
 pip install pytest
 ```
 
-## Utilizzo
+## Usage
 
-Lancia sempre i comandi dalla radice della repository.
+Always run commands from the repository root.
 
-Eseguire i test:
+Run the tests:
 
 ```bash
 python -m pytest
 ```
 
-Provare il parsing su un campione salvato:
+Test parsing against a saved sample:
 
 ```bash
 python -c "import json; from src.adapters.grailed import parse; data = json.load(open('samples/grailed_hit.json', encoding='utf-8')); [print(l) for l in parse(data)]"
 ```
 
-Eseguire un modulo del progetto (punti al posto delle barre, senza `.py`):
+Run a project module (use dots instead of slashes, without the `.py` extension):
 
 ```bash
 python -m src.adapters.grailed
 ```
 
-## Note su Grailed
+## Grailed Notes
 
-- La ricerca passa dall'endpoint Algolia usato dal sito.
-- La chiave di accesso copiata dal browser **scade dopo circa un'ora**: va rigenerata, probabilmente in modo automatico con Playwright.
-- Gli annunci stanno in `data["results"][0]["hits"]`.
-- L'ID dell'annuncio è `objectID` (stringa) e l'URL ha il formato `https://www.grailed.com/listings/<id>`.
+- Search requests are sent through the Algolia endpoint used by the website.
+- The API key copied from the browser **expires after approximately one hour**. It needs to be regenerated, potentially through an automated Playwright workflow.
+- Listings are located in `data["results"][0]["hits"]`.
+- The listing ID is `objectID` (string), and the URL follows this format: `https://www.grailed.com/listings/<id>`.
 
 ## Roadmap
 
-1. Verificare i campi degli annunci venduti su Grailed e aggiungere il relativo test
-2. Rigenerazione automatica della chiave Algolia
-3. Salvataggio dei listing in locale (SQLite)
-4. Adapter per Vinted e Mercari JP
-5. Calcolo prezzo di mercato e margine di rivendita
-6. Filtri per brand, taglia e prezzo
-7. Web app, con possibile accesso da mobile in seguito
+1. Verify the fields available on sold Grailed listings and add the corresponding tests.
+2. Implement automatic Algolia API key regeneration.
+3. Store listings locally using SQLite.
+4. Implement adapters for Vinted and Mercari JP.
+5. Develop market price evaluation and resale margin calculations.
+6. Implement filters for brand, size, and price.
+7. Build a web application, with potential mobile access in the future.
 
-## Avvertenze
+## Important Notes
 
-I dati vengono letti da endpoint non documentati ufficialmente, che possono cambiare senza preavviso. Il progetto va usato con volumi bassi, per uso personale, nel rispetto dei termini di servizio delle piattaforme.
+The project retrieves data from endpoints that are not officially documented and may change without notice. It should be used with low request volumes for personal purposes and in compliance with each platform's Terms of Service.
