@@ -6,4 +6,7 @@ venv/
 .venv/
 
 __pycache__/
+.pytest_cache/
+tempCodeRunnerFile.py
+*.db
 data/

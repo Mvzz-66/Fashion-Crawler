@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project
 
-Personal, local-only tool that searches second-hand fashion marketplaces to judge whether a price is good and estimate resale margin. Python 3.10+. The README is in Italian and holds the status table and roadmap. Only Grailed is implemented; Vinted and Mercari JP are planned.
+Personal, local-only tool that searches second-hand fashion marketplaces to judge whether a price is good and estimate resale margin. Python 3.10+. The README holds the status table and roadmap. Only Grailed is implemented; Vinted and Mercari JP are planned.
 
 `docs/PLAN.md` is the source of truth for scope, design (schema, pricing and margin formulas, `config/costs.toml`) and the phased roadmap. Check it before adding features, and keep it in sync when a design decision changes.
 
@@ -22,12 +22,12 @@ python -m src.adapters.grailed                       # parse samples/grailed_hit
 
 No linter or build step is configured.
 
-Some files in `tests/` are manual scripts that pytest does not collect. Run them directly:
+`scripts/` holds manual scripts. Run them directly:
 
 ```bash
-python tests/algoliaApiTImeCheck.py   # time left on the Algolia key in .env
-python tests/statusAlgoliaCheck.py "rick owens"   # LIVE search (default "number nine"); overwrites samples/grailed_search.json
-python tests/parcerGrailed.py         # dump the fields of the first sample hit
+python scripts/algoliaApiTImeCheck.py   # time left on the Algolia key in .env
+python scripts/statusAlgoliaCheck.py "rick owens"   # LIVE search (default "number nine"); overwrites samples/grailed_search.json only on a 200
+python scripts/parcerGrailed.py         # dump the fields of the first sample hit
 ```
 
 ## Architecture
@@ -35,8 +35,9 @@ python tests/parcerGrailed.py         # dump the fields of the first sample hit
 Each platform has an adapter that turns raw responses into the common `Listing` dataclass (`src/models.py`); everything downstream should depend only on `Listing`.
 
 - Parsing is separate from fetching. `src/adapters/grailed.py` has only the pure functions `parse(data)` and `parse_hit(hit)`, tested offline against saved real responses in `samples/`.
-- Fetching is not implemented in `src/` yet. The only working request is in `tests/statusAlgoliaCheck.py`.
-- `BaseAdapter` in `src/adapters/base.py` defines the intended interface, `fetch_listings(query, *, sold, limit)`, but nothing subclasses it. It currently fails to import: it uses `from models import Listing` instead of `from src.models import Listing`.
+- Fetching is not implemented in `src/` yet. The only working request is in `scripts/statusAlgoliaCheck.py`.
+- `BaseAdapter` in `src/adapters/base.py` defines the intended interface, `fetch_listings(query, *, sold, limit)`, but nothing subclasses it.
+- `src/db/schema.sql` is the SQLite schema. No code in `src/` uses it yet; `*.db` files are not tracked.
 - `Listing` keeps `*_raw` fields as the platform wrote them. `price` is a `Decimal` in the original currency, excluding shipping; `status` is `"active"` or `"sold"`; `fetched_at` is UTC.
 
 ## Grailed

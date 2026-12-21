@@ -8,7 +8,7 @@ from dotenv import load_dotenv   # pip install python-dotenv httpx
     200 - OK: The endpoint is reachable and responding correctly.
     400 - Bad Request: The request was malformed or invalid, probably due to old api key.
 
-    Usage: python tests/statusAlgoliaCheck.py "rick owens"
+    Usage: python scripts/statusAlgoliaCheck.py "rick owens"
     The brand comes from the argument, the API key only authenticates the request.
 """
 
@@ -29,5 +29,11 @@ body = {"requests": [{
 
 r = httpx.post(URL, headers=headers, json=body, timeout=20)
 print(f"{r.status_code} - query: {query}")
-with open("samples/grailed_search.json", "w", encoding="utf-8") as f:
-    json.dump(r.json(), f, ensure_ascii=False, indent=2)
+
+if r.status_code == 200:
+    with open("samples/grailed_search.json", "w", encoding="utf-8") as f:
+        json.dump(r.json(), f, ensure_ascii=False, indent=2)
+    print("The file has been updated successfully.")
+
+else:
+    print(f"HTTP error {r.status_code}. The file has not been modified.")

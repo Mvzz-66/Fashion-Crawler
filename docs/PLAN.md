@@ -17,7 +17,7 @@ A personal, local tool that searches second-hand fashion listings, says whether 
 
 Margins are always calculated in **EUR, for a resale on Vinted Italy**.
 
-What already exists: `Listing` in `src/models.py`, `parse()` / `parse_hit()` in `src/adapters/grailed.py` (tested on active listings), the `BaseAdapter` interface in `src/adapters/base.py` (unused, with a broken import), and a manual live search in `tests/statusAlgoliaCheck.py`.
+What already exists: `Listing` in `src/models.py`, `parse()` / `parse_hit()` in `src/adapters/grailed.py` (tested on active listings), the `BaseAdapter` interface in `src/adapters/base.py` (unused), and a manual live search in `scripts/statusAlgoliaCheck.py`.
 
 ---
 
@@ -179,7 +179,7 @@ None of the three platforms offers an official public API for searching listings
 
 | | Grailed | Vinted (vinted.it) | Mercari JP |
 |---|---|---|---|
-| Endpoint | Algolia `…/1/indexes/*/queries` (*exists*, `tests/statusAlgoliaCheck.py`) | `/api/v2/catalog/items` (*to verify*) | `api.mercari.jp` search (*to verify*) |
+| Endpoint | Algolia `…/1/indexes/*/queries` (*exists*, `scripts/statusAlgoliaCheck.py`) | `/api/v2/catalog/items` (*to verify*) | `api.mercari.jp` search (*to verify*) |
 | Authentication | Algolia key from the site, expires after about **1 hour** | session cookie set by loading the homepage | **DPoP** header: a signed JWT generated per request (*to verify*) |
 | Active listings | yes, index `Listing_by_listing_quality_production` | yes | yes |
 | Sold listings | separate sold index (**name to verify** in browser devtools); fields `sold_price`, `sold_at` | **not searchable**: asking prices only | yes, via a sold-out status filter (*to verify*) |
@@ -190,7 +190,7 @@ None of the three platforms offers an official public API for searching listings
 
 **Per platform:**
 
-1. **Grailed (P1).** Move the request from `tests/statusAlgoliaCheck.py` into `GrailedAdapter.fetch_listings`. A Playwright helper opens grailed.com, captures the `x-algolia-api-key` header from the first search request and caches it with its `validUntil` (already decoded in `tests/algoliaApiTImeCheck.py`). It refreshes only when the key is about to expire. Confirm the sold index name, save a sold sample to `samples/`, and add a test.
+1. **Grailed (P1).** Move the request from `scripts/statusAlgoliaCheck.py` into `GrailedAdapter.fetch_listings`. A Playwright helper opens grailed.com, captures the `x-algolia-api-key` header from the first search request and caches it with its `validUntil` (already decoded in `scripts/algoliaApiTImeCheck.py`). It refreshes only when the key is about to expire. Confirm the sold index name, save a sold sample to `samples/`, and add a test.
 2. **Vinted (P4).** Get the session cookie (plain HTTP first, Playwright if blocked), then query the catalog with filters for brand, size and condition IDs. Those IDs are Vinted's own, so they go in a mapping table. Because sold prices aren't available, Vinted asking prices are converted to an expected sale price (section 5) and calibrated against `my_sales`.
 3. **Mercari JP (P5).** Generate the DPoP proof in Python (an ES256 key pair kept locally). If that proves unreliable, read listings from a buying-proxy site (Buyee / ZenMarket), which is also the actual purchase route.
 

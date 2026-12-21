@@ -4,7 +4,7 @@ A personal tool for searching second-hand fashion listings across multiple marke
 
 > Personal, non-commercial project designed for individual use and local execution.
 
-The full plan (architecture, database schema, algorithms, roadmap and risks) is in [docs/PLAN.md](docs/PLAN.md) (in Italian).
+The full plan (architecture, database schema, algorithms, roadmap and risks) is in [docs/PLAN.md](docs/PLAN.md).
 
 ## Objectives
 
@@ -57,19 +57,24 @@ Raw platform response → parse() → Listing
 ```text
 Fashion-Crawler/
 ├── pytest.ini
+├── requirements.txt
 ├── docs/
 │   └── PLAN.md               # Project plan
 ├── samples/                  # Saved real responses used for testing
-│   └── grailed_hit.json
+│   ├── grailed_hit.json      # Fixed sample used by the test
+│   └── grailed_search.json   # Output of the last live search
+├── scripts/                  # Manual scripts (Algolia), run directly
 ├── src/
 │   ├── __init__.py
 │   ├── models.py             # Listing dataclass
+│   ├── db/
+│   │   └── schema.sql        # SQLite schema
 │   └── adapters/
 │       ├── __init__.py
+│       ├── base.py           # BaseAdapter interface
 │       └── grailed.py        # parse_hit() and parse() for Grailed
 └── tests/
-    ├── test_grailed.py
-    └── *.py                  # Manual scripts (Algolia), not collected by pytest
+    └── test_grailed.py
 ```
 
 ## Requirements
@@ -103,10 +108,10 @@ Run a project module (use dots instead of slashes, without the `.py` extension):
 python -m src.adapters.grailed
 ```
 
-Run a live Grailed search (requires a valid key in `.env`; overwrites `samples/grailed_search.json`):
+Run a live Grailed search (requires a valid key in `.env`; overwrites `samples/grailed_search.json` only if the request succeeds):
 
 ```bash
-python tests/statusAlgoliaCheck.py "rick owens"
+python scripts/statusAlgoliaCheck.py "rick owens"
 ```
 
 ## Grailed Notes
