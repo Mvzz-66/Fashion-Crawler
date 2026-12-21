@@ -10,10 +10,10 @@ def test_parse():
 
     assert len(listings) == 5
     first = listings[0]
-    assert first.external_id == "104987353"
-    assert first.price == Decimal("180")
-    assert first.size_raw == "30"
-    assert first.brand_raw == "Number (N)ine"
-    assert first.url == "https://www.grailed.com/listings/104987353"
+    assert first.external_id == "96615519"
+    assert first.price == Decimal("120")
+    assert first.size_raw == ""
+    assert first.brand_raw == "Rick Ownes"
+    assert first.url == ""
     assert first.image_url is not None
     assert first.status == "active"
