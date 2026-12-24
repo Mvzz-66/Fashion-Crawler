@@ -6,6 +6,9 @@
   ],
   "python-envs.defaultEnvManager": "ms-python.python:system",
   "python.terminal.useEnvFile": true,
+  "terminal.integrated.env.windows": {
+    "PYTHONPATH": "${workspaceFolder}"
+  },
   "terminal.integrated.env.linux": {
     "PYTHONPATH": "${workspaceFolder}"
   }
